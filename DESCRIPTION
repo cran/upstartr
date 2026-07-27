@@ -1,7 +1,7 @@
 Package: upstartr
 Type: Package
 Title: Utilities Powering the Globe and Mail's Data Journalism Template
-Version: 0.1.2
+Version: 0.2.0
 Authors@R: 
     c(person(given = "Tom",
              family = "Cardoso",
@@ -20,19 +20,19 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 3.6.3)
 Imports: here, stringr, readxl, magrittr, readr, purrr, ggplot2, glue,
-        dplyr, librarian, openxlsx, knitr, beepr, tidytext, scales,
-        rmarkdown, textclean, sf, tgamtheme, crayon
-Suggests: testthat (>= 3.0.0)
+        dplyr, librarian, openxlsx, knitr, tidytext, scales, rmarkdown,
+        textclean, crayon
+Suggests: testthat (>= 3.2.0), withr, beepr, sf, tgamtheme
 Language: en-US
 URL: https://github.com/globeandmail/upstartr,
         https://globeandmail.github.io/upstartr/
 BugReports: https://github.com/globeandmail/upstartr/issues
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.2
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2024-01-09 16:56:43 UTC; tcardoso
+Packaged: 2026-07-27 04:47:28 UTC; tcardoso
 Author: Tom Cardoso [aut, cre] (creator and maintainer),
   Michael Pereira [ctb],
   The Globe and Mail Inc. [cph]
 Repository: CRAN
-Date/Publication: 2024-01-09 17:50:02 UTC
+Date/Publication: 2026-07-27 06:50:02 UTC

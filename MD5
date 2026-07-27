@@ -1,15 +1,15 @@
-6e0add12a5ccd5dbbd366a2e508d0197 *DESCRIPTION
+89da8acbd967387141af4e1dc97fbc52 *DESCRIPTION
 93036b064408fce7d783ebb4b0a2d87a *LICENSE
 bf4bc9f16c78f7e026d8292aa48e5422 *NAMESPACE
-02a499302a7fb17870a41651b5b3c991 *NEWS.md
+530e007269c420bfff6bedc56afe2b85 *NEWS.md
 ea9f38f7ad7c3109206a48365d51e8f7 *R/dir.R
 71bea43b450bb459ff310a11605b6994 *R/graphics.R
 422eceeb9588e2616282cf07f19bf195 *R/helpers.R
-34f1c3623be214b2172c203ed7d25a16 *R/init.R
+ae98b4750103b20adb5cb89d7ba6f0d2 *R/init.R
 db9dc1962baf45caa35b94f3b9eefd4a *R/read.R
-83fafab02e52cd8243e816b73fa5bd77 *R/run.R
+dac2dbd50e6aa44dff227b6b62bb4e27 *R/run.R
 fcd441b4b37a21543c6996cec32c4af2 *R/utils.R
-cae7c9c0473f8f0179456d070861dbf1 *R/write.R
+5a0e7e4a1409d2fd3acb41ad6b610152 *R/write.R
 f7b8a26195f540a0d64d5fe0033659c3 *README.md
 8533dcf65ffd63249be882104b053036 *man/begin_processing.Rd
 db988d2a4b8797f546b3e824d416c038 *man/calc_index.Rd
@@ -30,7 +30,7 @@ d2069794f9c9aafecb05286c13d5a802 *man/dir_scrape.Rd
 b8d0bd868e24d275e9fc275b1a6c9acc *man/end_processing.Rd
 55f80d3da544a8370b12d38707d48ad6 *man/figures/logo.png
 3a12f5b5f19d67e9fc5d7ee886722b4d *man/grapes-not_in-grapes.Rd
-2ec83ebdba55226ec686897d9e65c2a0 *man/initialize_startr.Rd
+11738ad54c2ed6afe76bda9df62166b9 *man/initialize_startr.Rd
 dcd30b8028e9106e1d4c538807e0c719 *man/not.na.Rd
 98784522062ac2ffa54ff7c7ff7bc671 *man/not.null.Rd
 9849984ce75d3aae5bfd02148e740aa8 *man/read_all_excel_sheets.Rd
@@ -53,3 +53,6 @@ a09c323aa1bdc92882f4802d8e14570c *man/write_plot.Rd
 8a5232fd2e83878891398485a4c7ea9d *man/write_shp.Rd
 1ad4c7ba5d8f4db7152a2a0fdc04bb6f *tests/testthat.R
 6b4418653b66622d022b7fe85eb1d4a8 *tests/testthat/test-helpers.R
+1e816adf701b746d6503ad65359308c8 *tests/testthat/test-init.R
+2f8ec4234cee3c1f14c15e227bfb332b *tests/testthat/test-run.R
+cf1705318515b1fc96cde27eb59fa8b8 *tests/testthat/test-write.R
