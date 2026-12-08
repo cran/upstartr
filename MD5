@@ -1,11 +1,11 @@
-89da8acbd967387141af4e1dc97fbc52 *DESCRIPTION
+83c56db6063223ada73c372603f52708 *DESCRIPTION
 93036b064408fce7d783ebb4b0a2d87a *LICENSE
 bf4bc9f16c78f7e026d8292aa48e5422 *NAMESPACE
-530e007269c420bfff6bedc56afe2b85 *NEWS.md
+40e2ca187e968754b66290cad15d39fb *NEWS.md
 ea9f38f7ad7c3109206a48365d51e8f7 *R/dir.R
 71bea43b450bb459ff310a11605b6994 *R/graphics.R
 422eceeb9588e2616282cf07f19bf195 *R/helpers.R
-ae98b4750103b20adb5cb89d7ba6f0d2 *R/init.R
+2f15235ebe3182f288f3964f96f3fda7 *R/init.R
 db9dc1962baf45caa35b94f3b9eefd4a *R/read.R
 dac2dbd50e6aa44dff227b6b62bb4e27 *R/run.R
 fcd441b4b37a21543c6996cec32c4af2 *R/utils.R
@@ -53,6 +53,6 @@ a09c323aa1bdc92882f4802d8e14570c *man/write_plot.Rd
 8a5232fd2e83878891398485a4c7ea9d *man/write_shp.Rd
 1ad4c7ba5d8f4db7152a2a0fdc04bb6f *tests/testthat.R
 6b4418653b66622d022b7fe85eb1d4a8 *tests/testthat/test-helpers.R
-1e816adf701b746d6503ad65359308c8 *tests/testthat/test-init.R
+9f412ca9a14b34bc5b58a79756ad986f *tests/testthat/test-init.R
 2f8ec4234cee3c1f14c15e227bfb332b *tests/testthat/test-run.R
 cf1705318515b1fc96cde27eb59fa8b8 *tests/testthat/test-write.R
